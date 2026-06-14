@@ -42,6 +42,6 @@
 
 * Email: [venkeynasara1547@gmail.com](mailto:venkeynasara1547@gmail.com)
 * LinkedIn: www.linkedin.com/in/durgaprasad027
-* GitHub: github.com/Durgaprasadnasari
+* GitHub: https://github.com/durga-ai-gen
 
 ⚡ *"Learning, Building, and Growing every day."*
